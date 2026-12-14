@@ -2,7 +2,7 @@
 
 In this project, I analyzed a dataset of 255,347 consumer loans to figure out what drives borrower defaults and where the highest financial exposure sits. Instead of just looking at default percentages on their own, I wanted to see how default rates compare against total loan amounts across different credit scores, income levels, debt-to-income (DTI) ratios, employment types, and loan purposes.
 
-![Power BI Dashboard](visuals/dashboard.png)
+![Dashboard preview](visuals/dashboard.png)
 
 ## Tools Used
 * **Python (Pandas / Jupyter Notebook):** Checked for missing values and duplicates, cleaned the data, and created binned categories (`credit_band`, `dti_band`, `income_band`, `loan_size_band`) for easier grouping.
