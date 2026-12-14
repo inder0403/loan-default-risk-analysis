@@ -20,7 +20,7 @@ In this project, I analyzed a dataset of 255,347 consumer loans to figure out wh
 * **Watch Business and Auto portfolios closely:** Because these two categories carry the highest defaulted dollar/rupee exposure (`907.68M` and `880.25M`), even small improvements in early repayment tracking here would make a meaningful difference.
 
 ## Project Files
-* `notebooks/loan_default_eda.ipynb` – Data cleaning and feature binning in Python
-* `sql/loan_default_analysis.sql` – BigQuery SQL queries used for the analysis
-* `dashboard/loan_default_dashboard.pbix` – Power BI report file
-* `visuals/dashboard.png` – Screenshot of the final dashboard
+* `loan_default_cleaning_eda.ipynb` – Data cleaning and feature binning in Python
+* `loan_default_analysis.sql` – BigQuery SQL queries used for the analysis
+* `loan_default_dashboard.pbix` – Power BI report file
+* `dashboard.png` – Screenshot of the final dashboard
